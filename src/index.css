@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #000000;
+    --color-fg: #ffffff;
+    --color-border: #404040;
+    --color-card: #171717;
+    --color-muted: #737373;
+  }
+
+  html {
+    @apply bg-black text-white antialiased;
+  }
+
+  body {
+    @apply min-h-screen font-sans;
+  }
+
+  * {
+    @apply border-gray-700;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-primary {
+    @apply bg-white text-black hover:bg-gray-200;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent text-white border border-gray-700 hover:bg-gray-900;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-white hover:bg-gray-900;
+  }
+
+  .card {
+    @apply bg-gray-900 border border-gray-700 rounded-lg;
+  }
+
+  .input {
+    @apply w-full bg-black border border-gray-700 rounded px-3 py-2 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-300 mb-1;
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171717;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #404040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #525252;
+}
